@@ -66,12 +66,12 @@ them to free look-alikes only for the PDF preview.
 
 ## If you'd rather not run this yourself
 
-[PubToWord](https://pubtoword.netlify.app/?utm_source=github&utm_medium=oss&utm_campaign=006-publisher-rescue)
+[PubToWord](https://pubtoword.netlify.app/?utm_source=github-own&utm_medium=content&utm_campaign=006-publisher-rescue)
 runs this conversion and then fixes the leftovers by hand (wrapping, page-spanning stories, fonts):
 $25 per publication, Word + PDF back. It's run by the same people who wrote this script.
 
 There is also a free step-by-step guide for opening `.pub` files after Publisher:
-[Open .pub files after Publisher](https://pubtoword.netlify.app/open-pub-files-after-publisher.html?utm_source=github&utm_medium=oss&utm_campaign=006-publisher-rescue).
+[Open .pub files after Publisher](https://pubtoword.netlify.app/open-pub-files-after-publisher.html?utm_source=github-own&utm_medium=content&utm_campaign=006-publisher-rescue).
 
 ## Credits
 
