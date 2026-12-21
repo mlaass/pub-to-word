@@ -50,6 +50,23 @@ The script prints what it found, for example:
 Pages: 4; text boxes: 63; chains: 12; images: 10; shapes: 15; skipped: 0
 ```
 
+## Just need the text and photos? (browser, no install)
+
+`browser/pubextract.js` is a small dependency-free reader that runs in any browser or in Node. It opens the
+`.pub` (an OLE compound file), reads the text stream (`Quill/QuillSub/CONTENTS`, chunk `TEXT`, UTF-16) and the
+picture store (`Escher/EscherDelayStm`: JPEG, PNG and GIF pictures; clip-art metafiles are counted, not decoded).
+It doesn't rebuild the layout. Try it without installing anything:
+[free .pub text and picture extractor](https://pubtoword.netlify.app/pub-file-text-extractor.html?utm_source=github-own&utm_medium=content&utm_campaign=006-publisher-rescue)
+(the file stays in your browser).
+
+```js
+const { extract } = require("./browser/pubextract.js");
+const buf = require("fs").readFileSync("SampleNewsletter.pub");
+const r = extract(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length));
+console.log(r.text);                         // all text, stories first
+console.log(r.pictures.map(p => p.ext));     // [ 'jpg' ]; p.data is a Uint8Array
+```
+
 ## Known limits
 
 - **Text doesn't wrap around pictures.** libmspub drops Publisher's wrap outlines, so move or resize the box by hand.
