@@ -1,5 +1,5 @@
 /* PubToWord: read the text and pictures out of a Publisher .pub file, in the browser.
-   Nothing is uploaded. Reads the OLE compound file, the Quill text stream (Quill/QuillSub/CONTENTS,
+   MIT License, (c) 2026 Top Focus LLC. Nothing is uploaded. Reads the OLE compound file, the Quill text stream (Quill/QuillSub/CONTENTS,
    chunk "TEXT", UTF-16LE) and the Escher picture store (Escher/EscherDelayStm, bitmap BLIPs). */
 (function (root) {
   "use strict";
